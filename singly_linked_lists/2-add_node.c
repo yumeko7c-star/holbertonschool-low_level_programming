@@ -30,7 +30,8 @@ list_t *add_node(list_t **head, const char *str)
 			free(new_node);
 			return (NULL);
 		}
-		len = strlen(dup_str);
+		while (str[len] != '\0')
+			len++;
 	}
 	else
 	{
