@@ -7,7 +7,7 @@
  *
  * Return: 1 if n is prime, otherwise 0
  */
-static int check_divisor(int n, int divisor)
+int check_divisor(int n, int divisor)
 {
 	if (divisor > n / divisor)
 		return (1);
